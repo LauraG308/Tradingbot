@@ -1,20 +1,24 @@
 {
   "bots": [
     {
-      "strategy_id": "buyhold_world_etf",
-      "cash": 156.11625000000004,
+      "strategy_id": "core_satellite_factor",
+      "cash": 9702.7,
       "positions": {
-        "URTH": {
-          "shares": 33.47789509628071,
-          "avg_price": 195.85707169291086
+        "MTUM": {
+          "shares": 0.0,
+          "avg_price": 0.0
         },
-        "VT": {
-          "shares": 22.033373482641444,
-          "avg_price": 148.79433930454883
+        "QUAL": {
+          "shares": 0.0,
+          "avg_price": 0.0
+        },
+        "SMH": {
+          "shares": 0.0,
+          "avg_price": 0.0
         }
       },
       "total_fees_paid": 0.0,
-      "starting_capital": 9991.44
+      "starting_capital": 9702.7
     },
     {
       "strategy_id": "dividend_value",
@@ -62,26 +66,26 @@
     },
     {
       "strategy_id": "rsi_swing",
-      "cash": 9947.65,
+      "cash": 4419.527777777777,
       "positions": {
         "AAPL": {
           "shares": 0.0,
           "avg_price": 0.0
         },
         "MSFT": {
-          "shares": 0.0,
-          "avg_price": 0.0
+          "shares": 7.74395318533174,
+          "avg_price": 428.19000244140625
         },
         "NVDA": {
-          "shares": 0.0,
-          "avg_price": 0.0
+          "shares": 17.879459956167977,
+          "avg_price": 123.62000274658205
         }
       },
-      "total_fees_paid": 0.0,
+      "total_fees_paid": 1.98,
       "starting_capital": 9947.65
     }
   ],
-  "week": 20,
+  "week": 21,
   "swap_history": [
     {
       "week": 1,
@@ -202,6 +206,12 @@
       "removed": "core_satellite_factor",
       "added": "rsi_swing",
       "date": "2026-12-07T20:27:14.431324"
+    },
+    {
+      "week": 21,
+      "removed": "buyhold_world_etf",
+      "added": "core_satellite_factor",
+      "date": "2026-12-15T03:06:10.256054"
     }
   ]
 }
